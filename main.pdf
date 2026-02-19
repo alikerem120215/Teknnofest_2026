@@ -1,0 +1,12 @@
+Bu proje, deprem sonrasında enkaz altında kalan ve telefonları yanlarında 
+olan kazazedelerin, baz istasyonlarının yıkılması nedeniyle yaşadıkları
+iletişim sorununa yenilikçi bir çözüm sunmaktadır. Geliştirilen sistemde,
+bir drone üzerine yerleştirilen ESP32 ve Wi-Fi anteni aracılığıyla, enkaz
+altındaki telefonlardan yayılan özel sinyallerin ve GPS konumlarının tespit 
+edilmesi hedeflenmektedir. Kullanıcıların önceden yüklediği bir mobil
+uygulama üzerinden gönderdikleri bu konum verileri, drone tarafından 
+yakalanarak doğrudan arama-kurtarma ekiplerine iletilmekte ve böylece hayati
+önem taşıyan ilk müdahale süreci hızlandırılmaktadır. Mevcut ticari uçan 
+baz istasyonlarından farklı olarak tamamen afet odaklı ve düşük maliyetli 
+bir yapı sunan bu çalışma, enkaz altındaki insanlara ulaşmayı çok daha 
+kolay ve etkili hale getirmeyi amaçlamaktadır.
